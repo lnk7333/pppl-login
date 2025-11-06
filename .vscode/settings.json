@@ -1,0 +1,8 @@
+{
+    "java.project.referencedLibraries": [
+        "C:\\tomcat\\apache-tomcat-11.0.11\\lib\\*", 
+        // ATAU, jika Anda merujuk per file:
+        // "C:\\tomcat\\apache-tomcat-11.0.11\\lib\\jakarta.servlet-api.jar",
+        // ... (path ke mysql-connector-j.jar)
+    ]
+}
